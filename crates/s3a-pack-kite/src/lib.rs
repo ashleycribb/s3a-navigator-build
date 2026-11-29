@@ -9,6 +9,7 @@ mod consent;
 mod context;
 mod error;
 mod front_matter;
+mod graph;
 mod open;
 mod page;
 mod port;
@@ -21,6 +22,10 @@ pub use consent::{ConsentClass, ConsentEval};
 pub use context::{Clock, KiteContext, ProcessClock, REQUIRED_UA_FONTS};
 pub use error::KiteError;
 pub use front_matter::{parse_front_matter, parse_front_matter_bytes, FrontMatter};
+pub use graph::{
+    Graph, GraphNode, KindRegistry, Link, LinkId, NodeId, NodeKind, PortArity, PortDecl,
+    PortDirection, PortPresence, Position,
+};
 #[cfg(unix)]
 pub use open::open_path;
 pub use open::{
