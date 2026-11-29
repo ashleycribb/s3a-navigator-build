@@ -18,6 +18,7 @@ mod render;
 mod report;
 mod types;
 mod verify;
+mod viewport;
 
 pub use connect::check_connect;
 pub use consent::{ConsentClass, ConsentEval};
@@ -43,3 +44,4 @@ pub use render::{
 pub use report::KiteVerificationReport;
 pub use types::Hit;
 pub use verify::DerivedVerification;
+pub use viewport::Viewport;
