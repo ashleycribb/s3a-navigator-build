@@ -5,6 +5,7 @@
 //! The pack does not copy `tour.rs`'s type-82 consent branch or its
 //! stride-blind 128 KiB unsealed walker.
 
+mod connect;
 mod consent;
 mod context;
 mod error;
@@ -18,6 +19,7 @@ mod report;
 mod types;
 mod verify;
 
+pub use connect::check_connect;
 pub use consent::{ConsentClass, ConsentEval};
 pub use context::{Clock, KiteContext, ProcessClock, REQUIRED_UA_FONTS};
 pub use error::KiteError;
