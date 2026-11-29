@@ -11,6 +11,7 @@ mod error;
 mod front_matter;
 mod open;
 mod page;
+mod port;
 mod render;
 mod report;
 mod types;
@@ -20,11 +21,14 @@ pub use consent::{ConsentClass, ConsentEval};
 pub use context::{Clock, KiteContext, ProcessClock, REQUIRED_UA_FONTS};
 pub use error::KiteError;
 pub use front_matter::{parse_front_matter, parse_front_matter_bytes, FrontMatter};
+#[cfg(unix)]
+pub use open::open_path;
 pub use open::{
-    close, hit_test, open, open_path, open_verified, proceed_to_warehouse,
-    scholar_paper_records, verification_report, Handle, ScholarRoots,
+    close, hit_test, open, open_verified, proceed_to_warehouse, scholar_paper_records,
+    verification_report, Handle, ScholarRoots,
 };
 pub use page::render_page;
+pub use port::{port_compatible, PortSubtypes, PortType, SubtypeDecl};
 pub use render::{
     render_floor_detail, render_floor_transition, render_manifest, render_warehouse,
     RenderFrame, SemanticNode, TextRun, PAINT_BACKGROUND,
