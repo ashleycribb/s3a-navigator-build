@@ -6,6 +6,7 @@
 //! stride-blind 128 KiB unsealed walker.
 
 mod board_hit;
+mod board_paint;
 mod connect;
 mod consent;
 mod context;
@@ -23,6 +24,9 @@ mod viewport;
 mod wire;
 
 pub use board_hit::{hit_test_board, NodeRect, PortAnchor, WirePath};
+pub use board_paint::{
+    hit_targets, layout_board, layout_node, paint_nodes, BoardStyle, NodeLayout, PaintOp,
+};
 pub use connect::check_connect;
 pub use consent::{ConsentClass, ConsentEval};
 pub use context::{Clock, KiteContext, ProcessClock, REQUIRED_UA_FONTS};
