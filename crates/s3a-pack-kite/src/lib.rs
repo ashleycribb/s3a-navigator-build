@@ -5,6 +5,7 @@
 //! The pack does not copy `tour.rs`'s type-82 consent branch or its
 //! stride-blind 128 KiB unsealed walker.
 
+mod board_hit;
 mod connect;
 mod consent;
 mod context;
@@ -21,6 +22,7 @@ mod verify;
 mod viewport;
 mod wire;
 
+pub use board_hit::{hit_test_board, NodeRect, PortAnchor, WirePath};
 pub use connect::check_connect;
 pub use consent::{ConsentClass, ConsentEval};
 pub use context::{Clock, KiteContext, ProcessClock, REQUIRED_UA_FONTS};
