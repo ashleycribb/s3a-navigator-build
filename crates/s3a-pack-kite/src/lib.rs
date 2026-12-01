@@ -7,6 +7,7 @@
 
 mod board_hit;
 mod board_paint;
+mod board_wire;
 mod connect;
 mod consent;
 mod context;
@@ -26,6 +27,9 @@ mod wire;
 pub use board_hit::{hit_test_board, NodeRect, PortAnchor, WirePath};
 pub use board_paint::{
     hit_targets, layout_board, layout_node, paint_nodes, BoardStyle, NodeLayout, PaintOp,
+};
+pub use board_wire::{
+    paint_wires, rasterize_wires, wire_hit_targets, wire_paths, WireOp, WireStyle,
 };
 pub use connect::check_connect;
 pub use consent::{ConsentClass, ConsentEval};
